@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+<defs>
+<radialGradient id="bg" cx="36" cy="28" r="110" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2A2321"/><stop offset=".55" stop-color="#161415"/><stop offset="1" stop-color="#0F0E0F"/></radialGradient>
+<linearGradient id="arc" x1="38" y1="72" x2="75" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FF5A2A"/><stop offset="1" stop-color="#FFB070"/></linearGradient>
+<radialGradient id="glow" cx="74.75" cy="47.69" r="8.5" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFB070" stop-opacity=".9"/><stop offset="1" stop-color="#FF7A45" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="108" height="108" fill="url(#bg)"/>
+<path d="M38.444,70.556 A22,22 0 1,1 69.556,70.556" fill="none" stroke="#2C2826" stroke-width="7" stroke-linecap="round"/>
+<path d="M38.444,70.556 A22,22 0 1,1 74.75,47.69" fill="none" stroke="url(#arc)" stroke-width="7" stroke-linecap="round"/>
+<circle cx="74.75" cy="47.69" r="8.5" fill="url(#glow)"/>
+<circle cx="74.75" cy="47.69" r="3.4" fill="#FFF3E6"/>
+</svg>
